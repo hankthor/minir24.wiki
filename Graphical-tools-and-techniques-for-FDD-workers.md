@@ -1,3 +1,4 @@
+Contact me for FDD/CDD work at [https://www.linkedin.com/in/henrythtu/](https://www.linkedin.com/in/henrythtu/)
 # Pivoting and plotting tools
 * waterfall chart [here](https://github.com/tutrunghieu/minir24/blob/main/2411/waterfall.R)
 * gantt chart [here](https://raw.githubusercontent.com/tutrunghieu/minir24/refs/heads/main/2411/gantt.R)

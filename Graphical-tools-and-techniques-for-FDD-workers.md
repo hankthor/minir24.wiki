@@ -1,0 +1,11 @@
+# Pivoting and plotting tools
+* waterfall chart [here](https://github.com/tutrunghieu/minir24/blob/main/2411/waterfall.R)
+* gantt chart [here](https://raw.githubusercontent.com/tutrunghieu/minir24/refs/heads/main/2411/gantt.R)
+* world map with highlights and markers
+* flexible parametric view for FDD workers inside PBI workbook
+
+# Debugging and dissecting tools
+* DAX boxing view to identify outliers in columns
+* DAX flagging view to identify outliers in groups
+
+ 

@@ -1,8 +1,8 @@
 Message me at [https://www.linkedin.com/in/hankthor/](https://www.linkedin.com/in/hankthor/) for professional support on financial due diligence, geospatial analytics, social media analytics, unstructured data analytics.
 
 # Pivoting and plotting tools
-* waterfall chart [here](https://github.com/tutrunghieu/minir24/blob/main/2411/waterfall.R)
-* gantt chart [here](https://raw.githubusercontent.com/tutrunghieu/minir24/refs/heads/main/2411/gantt.R)
+* waterfall chart 
+* gantt chart 
 * flexible parametric view for FDD workers inside PBI workbook
 
 # Debugging and dissecting tools

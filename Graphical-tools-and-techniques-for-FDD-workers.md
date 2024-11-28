@@ -1,4 +1,4 @@
-Message me at [https://www.linkedin.com/in/henrythtu/](https://www.linkedin.com/in/henrythtu/) if you need professional support on financial due diligence, geospatial analytics, social media analytics, unstructured data analytics 
+Message me at [https://www.linkedin.com/in/hankthor/](https://www.linkedin.com/in/hankthor/) for professional support on financial due diligence, geospatial analytics, social media analytics, unstructured data analytics.
 
 # Pivoting and plotting tools
 * waterfall chart [here](https://github.com/tutrunghieu/minir24/blob/main/2411/waterfall.R)
